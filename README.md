@@ -37,6 +37,8 @@ npm start
 
 Puis ouvre `http://127.0.0.1:4173`.
 
+**Jeu en ligne (GitHub Pages)** : [https://petikvx.github.io/noyau-neon/](https://petikvx.github.io/noyau-neon/)
+
 Contrôles : ZQSD / WASD / flèches, souris pour viser, clic gauche pour tirer, Espace / Maj / clic droit pour le dash, E pour la PURGE. Tab bascule l'affichage AZERTY / QWERTY (AZERTY par défaut).
 
 Depuis l'écran titre, le lien discret **Linux natif** permet de télécharger l'archive et rappelle :
